@@ -28,3 +28,11 @@ Without them the form tells the visitor the message was not sent and points to e
 ## Deploy
 
 Any host that runs a Dockerfile will do. The app reads `PORT`.
+
+## Deployment
+
+Every push to `main` runs the tests and publishes the site to GitHub Pages
+(`.github/workflows/pages.yml`): https://nandananandy.github.io/MySite/
+
+GitHub Pages serves static files only, so the published copy shows an email link instead of the
+contact form. The form works when the Spring Boot app runs.
